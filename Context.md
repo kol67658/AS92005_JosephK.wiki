@@ -1,0 +1,1 @@
+The game is a full-combination of 2000s styled thriller & horror

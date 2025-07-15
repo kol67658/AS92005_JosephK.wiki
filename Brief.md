@@ -1,16 +1,8 @@
 The Initial brief
 Brief Paragraph
 
-What tools, technique, and convention will I be using for my unpublished 2D game & character? What is the title for my game?
-1. The Tools for my character I'll be using is the website called Character
+You will be playing a retired detective, living in a peaceful suburb of Chicago where you receive a phone call from the current head of the CPD, giving you a last assignment to finish off. Your objective is to solve the puzzles in every residents you been to
 
-***
-
-Who will be my following prototype/character/sprite?
-1. The will be called 
-
-
-***
 
 
 Final Brief

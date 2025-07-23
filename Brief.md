@@ -1,7 +1,7 @@
 The Initial brief
 Brief Paragraph
 
-In the 2D 1994 Thrill & horror-styled animation, you will be playing a retired detective (Marco Wachowski), living in a peaceful suburb of Chicago where you receive a phone call from the current head of the CPD, giving you a last job to finish off. The job is to detain a mysterious serial killer on a loose in NYC, alongside with his 2 intelligent, Crime-solving grandsons ( . The objective is to collect the evidence where the murder took place, interrogate the alibi who is involved with the murder, and solve each puzzle to unlock some secrets hidden in this haunted scenario. This game will be filled with full-on action and puzzle solving.
+In the 2D 2000s Thrill & horror-styled animation, you will be playing a retired detective (Marco Wachowski), living in a peaceful suburb of Chicago where you receive a phone call from the current head of the CPD, giving you a last job to finish off. The job is to detain a mysterious serial killer on a loose in NYC. However, he would need a assistant who can help his investigation, Fortunately, he has a 17-year old grandson, who has a intelligent IQ for crime-solving, and a camera to take photos for evidential purpose. The objective is to collect the evidence where the murder took place, interrogate the alibi who is involved with the murder, and solve each puzzle to unlock some secrets hidden in this haunted scenario. This game will be filled with full-on action and puzzle solving.
 
 
 

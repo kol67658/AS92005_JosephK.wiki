@@ -4,7 +4,7 @@ Tools for my project
 
 
 2. Character Creator:
-I use this website, so I can build a stunning avatar as my last resource to my published game. Bec
+I use this website, so I can build a stunning avatar as my last resource to my published game. Because it's give a realistic details, 
 
 
-3. Spline.com:
+3. Spline.com: I used the software to create 

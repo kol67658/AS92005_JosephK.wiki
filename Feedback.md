@@ -1,7 +1,9 @@
-Feedback: 
+# Feedback: 
 
+# Question
 What is your opinion of the character, the title of my game, and the story behind it? 
 
+# Feedback 1
 Tamahou R-A Feedback: What do you mean by “biological boys”? Are they biologically related to him? Were they crafted and built for the sole purpose of assisting him in his work? Please elaborate.  
 
 Secondly, what is the purpose and origin of his “department” you call it? Also, ‘department’ denotes that they are part of a larger organization, so, are they a sub-branch of law enforcement? Are they in the employ of influential figures? Are they a form of mercenary-detective agency, where they take jobs and requests from various individuals? Please explain further. 

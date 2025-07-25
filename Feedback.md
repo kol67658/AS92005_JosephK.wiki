@@ -12,6 +12,7 @@ Thirdly, what is the cause of his PTSD? Was it in relation to his line of work? 
 
 Joe replied: oopsy, sorry for anything that confused you, I have changed it right now, but, Thank you for the comments btw, I truly appreciate it 
 
+# Feedback 2
 Aydriano Feedback: 
 
 Well Joe, that is an interesting story that you made up. It is very good, but will this story be included in a game you make? 
@@ -22,6 +23,7 @@ Joe replied: Yes, the story above will be included in the game, as the theme wil
 
 Thank you, Joe. 
 
+# Feedback 3
 Teukin’s Feedback: 
 
 My opinion on the character: 

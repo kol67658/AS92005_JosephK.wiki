@@ -7,6 +7,10 @@
 <img width="348" height="771" alt="image" src="https://github.com/user-attachments/assets/0cd4a009-4429-40a9-a72e-f1b3ee5b8482" />
 
 # Prototype Character 3
+<img width="340" height="726" alt="image" src="https://github.com/user-attachments/assets/3bbe5899-6b01-45ee-9cbb-a5252a32c9ac" />
+
+
+# Prototype Character 4
 <img width="316" height="731" alt="image" src="https://github.com/user-attachments/assets/be58bb1e-842b-4670-ae13-2aeae1561aee" />
 
 

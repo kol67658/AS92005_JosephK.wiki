@@ -1,7 +1,11 @@
 # Screenshots
 
-# Prototype Character
+# Prototype Character 1
 <img width="620" height="645" alt="image" src="https://github.com/user-attachments/assets/3ca89e40-2de6-4690-80fe-b26ac66ed1ba" />
+
+# Prototype Character 2
+<img width="348" height="771" alt="image" src="https://github.com/user-attachments/assets/0cd4a009-4429-40a9-a72e-f1b3ee5b8482" />
+
 
 # Create a set 1
 <img width="847" height="495" alt="image" src="https://github.com/user-attachments/assets/c4c7773b-75c1-40e3-9203-7d811156b10f" />

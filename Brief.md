@@ -1,4 +1,5 @@
-The Initial brief
+My Initial brief is gonna be a 2D animated video game that follows the detectives, who is on the mission to crack some cases, searching for clues, and detaining a dangerous suspect on the loose, but it won't be easy, as there will be some paranormal activity occurs.
+
 Brief Paragraph
 
 This is my poster, which I have created as a draft for my published game, but it won't be a full game.

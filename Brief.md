@@ -1,6 +1,6 @@
 
 
-Brief Paragraph
+* New Brief Paragraph
 
 My Initial brief is gonna be a 2D animated video game that follows the detectives, who is on the mission to crack some cases, searching for clues, and detaining a dangerous suspect on the loose, but it won't be easy, as there will be some paranormal activity occurs.
 

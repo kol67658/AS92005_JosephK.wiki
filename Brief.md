@@ -14,7 +14,7 @@ What is the purpose:
 
 I genuinely want to develop and intentionally create a 2D animation model game that most people would enjoy. Because I want to create something for people who are into crime-solving hobbies, I want to learn the detective's perspective, and it engages with solving problems. 
 
-The title of the project will be called “Murder Paranormal”  
+The title of the project will be called “Murder Paranormal” because the reason I made this name is because this fits with the style including its aspect of the game and it holds a very significant symbolism of horror and puzzle.
 
 This game would be a combination of 2D duo Crime-Solving/Horror/Early-2000 graphic style games. This will include the style I’m using inspired by The Walten Files.  
 
